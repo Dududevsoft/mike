@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Sempre em Nossos Corações - Mike</title>
+    <style>
+        :root {
+            --cor-fundo: #fdfaf7;
+            --cor-texto: #5d5752;
+            --cor-detalhe: #d4a373;
+            --cor-borda: #e9edc9;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--cor-fundo);
+            color: var(--cor-texto);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        header h1 {
+            font-weight: 300;
+            margin-bottom: 10px;
+            color: var(--cor-detalhe);
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-style: italic;
+            opacity: 0.8;
+            max-width: 80%;
+            margin: 0 auto;
+        }
+
+        /* Galeria Responsiva */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            width: 100%;
+            max-width: 800px;
+            box-sizing: border-box;
+            justify-items: center;
+        }
+
+        .photo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .photo-circle {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid var(--cor-borda);
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        @media (max-width: 350px) {
+            .photo-circle {
+                width: 100px;
+                height: 100px;
+            }
+        }
+
+        .photo-circle:hover {
+            transform: scale(1.05);
+        }
+
+        .photo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Seção de Texto */
+        .tribute-text {
+            padding: 30px 25px;
+            max-width: 600px;
+            line-height: 1.8;
+            text-align: center;
+            box-sizing: border-box;
+            white-space: pre-wrap;
+        }
+
+        .tribute-text h3 {
+            color: var(--cor-detalhe);
+            margin-bottom: 20px;
+        }
+
+        /* --- NOVA SEÇÃO: Foto Grande com Degradê --- */
+        .final-photo-section {
+            width: 100%;
+            height: 60vh; /* Altura da foto (60% da altura da tela) */
+            min-height: 300px; /* Altura mínima */
+            
+            /* IMPORTANTE: Troque 'SUA_FOTO_GRANDE_AQUI.jpg' pelo nome real do arquivo */
+            background-image: 
+                /* O degradê (vai do transparente no topo para a cor do fundo embaixo) */
+                linear-gradient(to bottom, rgba(253, 250, 247, 0) 0%, rgba(253, 250, 247, 0.8) 80%, rgba(253, 250, 247, 1) 100%),
+                /* A imagem */
+                url('IMG_20260330_142153.jpg'); 
+            
+            background-size: cover; /* Cobre todo o espaço */
+            background-position: center; /* Centraliza a foto */
+            background-repeat: no-repeat;
+            margin-top: 20px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 40px 20px;
+            font-size: 0.9em;
+            opacity: 0.7;
+            text-align: center;
+            width: 100%;
+            line-height: 1.5;
+            background-color: var(--cor-fundo); /* Garante que o fundo do footer seja sólido */
+        }
+
+        /* Animação */
+        .fade-in {
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="fade-in">
+        <h1>Mike</h1>
+        <p>"Um amigo que deixou pegadas eternas em nossas vidas."</p>
+    </header>
+
+    <main class="fade-in" style="width: 100%; display: flex; flex-direction: column; align-items: center;">
+        <section class="gallery" id="galeria"></section>
+
+        <section class="tribute-text">
+            <h3>Nossa Saudade</h3>
+            <p>Oi, minha humana… minha querida Cássia 🐾
+
+Se você está lendo isso, é porque eu precisei ir… mas não fica triste por muito tempo, tá? Eu sei que dói, mas eu queria que você lembrasse de mim com aquele sorriso que você sempre dava quando eu aprontava alguma coisa ou corria todo feliz pela casa.
+
+Eu fui muito feliz com você. Sério mesmo. Cada carinho, cada passeio, cada vez que você falava comigo como se eu entendesse tudo… eu entendia sim, viu? Eu sentia o seu amor em cada momento.
+
+Eu queria poder te lamber mais uma vez, deitar do seu lado e ficar ali, quietinho, só aproveitando sua presença. Você era o meu mundo inteiro. Meu lugar seguro. Minha melhor amiga.
+
+Mas olha… eu não fui embora de verdade. Eu tô nas suas lembranças, naquele cantinho da casa onde eu gostava de ficar, nos pelos que provavelmente ainda vão aparecer por aí 😅, e principalmente no seu coração. É lá que eu vou morar agora.
+
+Não chora muito, por favor… porque quando você chora, eu também fico com saudade. Prefere lembrar de mim correndo, abanando o rabo, todo feliz só por te ver chegar.
+
+Obrigado por tudo, Cássia. Por me amar, por cuidar de mim, por ser minha família.
+
+Eu te amo… pra sempre ❤️🐶
+
+<strong>— Mike 🐾</strong></p>
+        </section>
+
+        <section class="final-photo-section"></section>
+
+    </main>
+
+    <footer>
+        Para sempre lembrado ❤️<br>
+        2026<br>
+        © Eduardo
+    </footer>
+
+    <script>
+        const fotos = [
+            'IMG_20260330_142117.jpg',
+            'IMG_20260330_142129.jpg',
+            'IMG_20260330_142141.jpg',
+            'IMG_20260330_142153.jpg',
+        ];
+
+        const galeriaContainer = document.getElementById('galeria');
+
+        function carregarGaleria() {
+            fotos.forEach(src => {
+                const divItem = document.createElement('div');
+                divItem.className = 'photo-item';
+
+                const divCircle = document.createElement('div');
+                divCircle.className = 'photo-circle';
+
+                const img = document.createElement('img');
+                img.src = src;
+                img.alt = "Foto de lembrança";
+                img.onerror = function() {
+                    this.src = 'https://via.placeholder.com/150?text=Foto';
+                };
+
+                divCircle.appendChild(img);
+                divItem.appendChild(divCircle);
+                galeriaContainer.appendChild(divItem);
+            });
+        }
+
+        window.onload = carregarGaleria;
+    </script>
+</body>
+</html>
